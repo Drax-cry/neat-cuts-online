@@ -1,5 +1,6 @@
 import { useState } from "react";
 import { Menu, X } from "lucide-react";
+import logo from "@/assets/logo.png";
 
 const links = [
   { label: "Serviços", href: "#servicos" },
@@ -13,8 +14,8 @@ const Navbar = () => {
   return (
     <nav className="fixed top-0 left-0 right-0 z-50 bg-background/80 backdrop-blur-md border-b border-border/50">
       <div className="max-w-6xl mx-auto px-4 flex items-center justify-between h-16">
-        <a href="#" className="font-display text-xl font-bold text-primary">
-          BarberShop
+        <a href="#" className="flex items-center">
+          <img src={logo} alt="Clube do Corte Barbearia" className="h-12" />
         </a>
         <div className="hidden md:flex items-center gap-8">
           {links.map((l) => (
