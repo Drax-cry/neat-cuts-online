@@ -4,7 +4,7 @@ const info = [
   { icon: MapPin, label: "Endereço", value: "Rua das Navalhas, 123 — Centro" },
   { icon: Phone, label: "Telefone", value: "(11) 99999-0000" },
   { icon: Clock, label: "Horário", value: "Seg-Sáb: 9h às 20h" },
-  { icon: Instagram, label: "Instagram", value: "@barbeariaestilo" },
+  { icon: Instagram, label: "Instagram", value: "@clubedocorte" },
 ];
 
 const ContactSection = () => {

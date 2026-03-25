@@ -15,7 +15,7 @@ const HeroSection = () => {
       </div>
       <div className="relative z-10 text-center px-4 max-w-4xl mx-auto">
         <p className="font-body text-primary uppercase tracking-[0.3em] text-sm mb-6 animate-fade-in-up">
-          Barbearia Premium
+          Clube do Corte Barbearia
         </p>
         <h1 className="font-display text-5xl md:text-7xl lg:text-8xl font-bold mb-6 animate-fade-in-up" style={{ animationDelay: "0.2s" }}>
           <span className="text-gold-gradient">Estilo</span>{" "}
