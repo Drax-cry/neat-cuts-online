@@ -1,11 +1,13 @@
 import { useState, useEffect } from "react";
 import { Menu, X } from "lucide-react";
+import { Link, useLocation } from "react-router-dom";
 import logo from "@/assets/logo.png";
 
 const links = [
-  { label: "Serviços", href: "#servicos" },
-  { label: "Sobre", href: "#sobre" },
-  { label: "Contato", href: "#contato" },
+  { label: "Serviços", href: "#servicos", type: "anchor" },
+  { label: "Sobre", href: "#sobre", type: "anchor" },
+  { label: "Contato", href: "#contato", type: "anchor" },
+  { label: "Franchising", href: "/franchising", type: "route" },
 ];
 
 const Navbar = () => {
@@ -27,19 +29,29 @@ const Navbar = () => {
       }`}
     >
       <div className="max-w-6xl mx-auto px-4 flex items-center justify-between">
-        <a href="#" className="flex items-center">
+        <Link to="/" className="flex items-center">
           <img src={logo} alt="Clube do Corte Barbearia" className="h-10 md:h-12 transition-all" />
-        </a>
+        </Link>
         <div className="hidden md:flex items-center gap-10">
-          {links.map((l) => (
-            <a
-              key={l.href}
-              href={l.href}
-              className="font-body text-xs uppercase tracking-[0.2em] text-foreground/70 hover:text-primary transition-colors"
-            >
-              {l.label}
-            </a>
-          ))}
+          {links.map((l) =>
+            l.type === "route" ? (
+              <Link
+                key={l.href}
+                to={l.href}
+                className="font-body text-xs uppercase tracking-[0.2em] text-foreground/70 hover:text-primary transition-colors"
+              >
+                {l.label}
+              </Link>
+            ) : (
+              <a
+                key={l.href}
+                href={l.href}
+                className="font-body text-xs uppercase tracking-[0.2em] text-foreground/70 hover:text-primary transition-colors"
+              >
+                {l.label}
+              </a>
+            )
+          )}
         </div>
         <button
           className="md:hidden text-foreground"
@@ -51,16 +63,27 @@ const Navbar = () => {
       </div>
       {open && (
         <div className="md:hidden bg-background/95 backdrop-blur-md border-t border-border/50 px-4 py-6 flex flex-col gap-5">
-          {links.map((l) => (
-            <a
-              key={l.href}
-              href={l.href}
-              onClick={() => setOpen(false)}
-              className="font-body text-xs uppercase tracking-[0.2em] text-foreground/70 hover:text-primary transition-colors"
-            >
-              {l.label}
-            </a>
-          ))}
+          {links.map((l) =>
+            l.type === "route" ? (
+              <Link
+                key={l.href}
+                to={l.href}
+                onClick={() => setOpen(false)}
+                className="font-body text-xs uppercase tracking-[0.2em] text-foreground/70 hover:text-primary transition-colors"
+              >
+                {l.label}
+              </Link>
+            ) : (
+              <a
+                key={l.href}
+                href={l.href}
+                onClick={() => setOpen(false)}
+                className="font-body text-xs uppercase tracking-[0.2em] text-foreground/70 hover:text-primary transition-colors"
+              >
+                {l.label}
+              </a>
+            )
+          )}
         </div>
       )}
     </nav>
