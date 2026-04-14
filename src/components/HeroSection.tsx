@@ -1,4 +1,5 @@
 import heroImg from "@/assets/hero-barber.jpg";
+import logo from "@/assets/logo.png";
 
 const HeroSection = () => {
   return (
@@ -11,31 +12,33 @@ const HeroSection = () => {
           height={1080}
           className="w-full h-full object-cover"
         />
-        <div className="absolute inset-0 bg-background/70" />
+        <div className="absolute inset-0 bg-background/75" />
       </div>
-      <div className="relative z-10 text-center px-4 max-w-4xl mx-auto">
-        <p className="font-body text-primary uppercase tracking-[0.3em] text-sm mb-6 animate-fade-in-up">
-          Clube do Corte Barbearia
-        </p>
-        <h1 className="font-display text-5xl md:text-7xl lg:text-8xl font-bold mb-6 animate-fade-in-up" style={{ animationDelay: "0.2s" }}>
+      <div className="relative z-10 text-center px-4 max-w-4xl mx-auto flex flex-col items-center">
+        <img
+          src={logo}
+          alt="Clube do Corte Barbearia"
+          className="w-36 md:w-48 mb-8 animate-fade-in-up drop-shadow-2xl"
+        />
+        <h1 className="font-display text-4xl md:text-6xl lg:text-7xl font-bold mb-6 animate-fade-in-up" style={{ animationDelay: "0.2s" }}>
           <span className="text-gold-gradient">Estilo</span>{" "}
           <span className="text-foreground">&</span>{" "}
           <span className="text-gold-gradient">Tradição</span>
         </h1>
-        <p className="font-body text-muted-foreground text-lg md:text-xl max-w-2xl mx-auto mb-10 animate-fade-in-up" style={{ animationDelay: "0.4s" }}>
+        <p className="font-body text-muted-foreground text-base md:text-lg max-w-xl mx-auto mb-10 animate-fade-in-up leading-relaxed" style={{ animationDelay: "0.4s" }}>
           Uma experiência única de barbearia onde tradição encontra sofisticação.
           Cortes precisos, barba impecável e um ambiente exclusivo.
         </p>
         <div className="flex flex-col sm:flex-row gap-4 justify-center animate-fade-in-up" style={{ animationDelay: "0.6s" }}>
           <a
             href="#servicos"
-            className="px-8 py-4 bg-primary text-primary-foreground font-body font-semibold uppercase tracking-wider text-sm hover:opacity-90 transition-opacity"
+            className="px-8 py-4 bg-primary text-primary-foreground font-body font-semibold uppercase tracking-wider text-sm hover:opacity-90 transition-opacity rounded-sm"
           >
             Nossos Serviços
           </a>
           <a
             href="#contato"
-            className="px-8 py-4 border border-primary text-primary font-body font-semibold uppercase tracking-wider text-sm hover:bg-primary hover:text-primary-foreground transition-colors"
+            className="px-8 py-4 border border-primary text-primary font-body font-semibold uppercase tracking-wider text-sm hover:bg-primary hover:text-primary-foreground transition-colors rounded-sm"
           >
             Agendar Horário
           </a>

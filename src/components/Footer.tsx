@@ -1,11 +1,12 @@
 import logo from "@/assets/logo.png";
 
 const Footer = () => (
-  <footer className="py-8 px-4 border-t border-border">
-    <div className="max-w-6xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-4">
-      <img src={logo} alt="Clube do Corte Barbearia" className="h-10" />
-      <p className="text-muted-foreground font-body text-sm">
-        © {new Date().getFullYear()} Clube do Corte. Todos os direitos reservados.
+  <footer className="py-10 px-4 border-t border-border/40">
+    <div className="max-w-6xl mx-auto flex flex-col items-center gap-4">
+      <img src={logo} alt="Clube do Corte Barbearia" className="h-12 opacity-70" />
+      <div className="divider-gold w-12" />
+      <p className="text-muted-foreground font-body text-xs tracking-wider">
+        © {new Date().getFullYear()} Clube do Corte Barbearia. Todos os direitos reservados.
       </p>
     </div>
   </footer>

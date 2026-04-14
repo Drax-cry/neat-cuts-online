@@ -1,4 +1,4 @@
-import { Scissors, SprayCan } from "lucide-react";
+import { Scissors } from "lucide-react";
 import cutImg from "@/assets/barber-cut.jpg";
 import beardImg from "@/assets/barber-beard.jpg";
 
@@ -31,45 +31,51 @@ const services = [
 
 const ServicesSection = () => {
   return (
-    <section id="servicos" className="py-24 px-4">
+    <section id="servicos" className="py-28 px-4 relative">
+      <div className="absolute top-0 left-1/2 -translate-x-1/2 w-px h-16 bg-gradient-to-b from-transparent via-primary/30 to-transparent" />
       <div className="max-w-6xl mx-auto">
-        <div className="text-center mb-16">
-          <Scissors className="w-8 h-8 text-primary mx-auto mb-4" />
-          <h2 className="font-display text-4xl md:text-5xl font-bold text-foreground mb-4">
+        <div className="text-center mb-20">
+          <Scissors className="w-7 h-7 text-primary mx-auto mb-4 opacity-70" />
+          <p className="text-primary uppercase tracking-[0.3em] text-xs font-body mb-3">
+            O que oferecemos
+          </p>
+          <h2 className="font-display text-3xl md:text-5xl font-bold text-foreground mb-5">
             Nossos Serviços
           </h2>
-          <div className="divider-gold w-24 mx-auto mb-6" />
-          <p className="text-muted-foreground font-body max-w-lg mx-auto">
-            Cada serviço é uma experiência pensada nos mínimos detalhes.
-          </p>
+          <div className="divider-gold w-20 mx-auto" />
         </div>
-        <div className="grid md:grid-cols-2 gap-6">
+        <div className="grid md:grid-cols-2 gap-8">
           {services.map((service, i) => (
             <div
               key={i}
-              className="group bg-card border border-border rounded-lg overflow-hidden hover:border-primary/40 transition-colors duration-300"
+              className="group bg-card/60 backdrop-blur-sm border border-border/60 rounded overflow-hidden hover:border-primary/30 transition-all duration-500 hover:shadow-[0_0_40px_-12px_hsl(40_70%_50%/0.15)]"
             >
               <div className="flex flex-col sm:flex-row">
-                <div className="sm:w-40 h-48 sm:h-auto flex-shrink-0 overflow-hidden">
+                <div className="sm:w-44 h-52 sm:h-auto flex-shrink-0 overflow-hidden">
                   <img
                     src={service.image}
                     alt={service.title}
                     loading="lazy"
                     width={800}
                     height={800}
-                    className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                    className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700"
                   />
                 </div>
-                <div className="p-6 flex flex-col justify-center">
-                  <h3 className="font-display text-xl font-semibold text-foreground mb-2">
+                <div className="p-7 flex flex-col justify-center flex-1">
+                  <h3 className="font-display text-lg font-semibold text-foreground mb-2">
                     {service.title}
                   </h3>
-                  <p className="text-muted-foreground font-body text-sm mb-4">
+                  <p className="text-muted-foreground font-body text-sm leading-relaxed mb-5">
                     {service.description}
                   </p>
-                  <span className="text-primary font-display text-2xl font-bold">
-                    {service.price}
-                  </span>
+                  <div className="flex items-center justify-between">
+                    <span className="text-primary font-display text-2xl font-bold">
+                      {service.price}
+                    </span>
+                    <span className="text-xs text-primary/60 font-body uppercase tracking-wider opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+                      Agendar →
+                    </span>
+                  </div>
                 </div>
               </div>
             </div>
