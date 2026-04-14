@@ -1,4 +1,4 @@
-@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Raleway:wght@300;400;500;600&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@400;700;900&family=Cinzel:wght@400;500;600;700&family=Raleway:wght@300;400;500;600&display=swap');
 
 @tailwind base;
 @tailwind components;
@@ -36,8 +36,8 @@
 
     --radius: 0.25rem;
 
-    --font-display: 'Playfair Display', serif;
-    --font-body: 'Raleway', sans-serif;
+    --font-display: 'Cinzel Decorative', serif;
+    --font-body: 'Cinzel', serif;
 
     --gold-gradient: linear-gradient(135deg, hsl(40 70% 50%), hsl(35 80% 60%), hsl(40 70% 50%));
     --shadow-gold: 0 4px 30px -8px hsl(40 70% 50% / 0.3);
