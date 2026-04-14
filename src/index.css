@@ -6,32 +6,32 @@
 
 @layer base {
   :root {
-    --background: 215 45% 6%;
-    --foreground: 40 20% 90%;
+    --background: 195 70% 18%;
+    --foreground: 40 20% 92%;
 
-    --card: 215 40% 10%;
-    --card-foreground: 40 20% 90%;
+    --card: 195 65% 14%;
+    --card-foreground: 40 20% 92%;
 
-    --popover: 215 40% 10%;
-    --popover-foreground: 40 20% 90%;
+    --popover: 195 65% 14%;
+    --popover-foreground: 40 20% 92%;
 
     --primary: 40 70% 50%;
-    --primary-foreground: 215 45% 6%;
+    --primary-foreground: 195 70% 12%;
 
-    --secondary: 215 35% 14%;
+    --secondary: 195 55% 22%;
     --secondary-foreground: 40 20% 85%;
 
-    --muted: 215 30% 12%;
-    --muted-foreground: 215 15% 50%;
+    --muted: 195 50% 16%;
+    --muted-foreground: 195 20% 55%;
 
     --accent: 40 70% 50%;
-    --accent-foreground: 215 45% 6%;
+    --accent-foreground: 195 70% 12%;
 
     --destructive: 0 84.2% 60.2%;
     --destructive-foreground: 210 40% 98%;
 
-    --border: 215 30% 16%;
-    --input: 215 30% 16%;
+    --border: 195 45% 24%;
+    --input: 195 45% 24%;
     --ring: 40 70% 50%;
 
     --radius: 0.25rem;
@@ -53,9 +53,9 @@
     @apply bg-background text-foreground;
     font-family: var(--font-body);
     background-image:
-      radial-gradient(ellipse 600px 400px at 20% 30%, hsl(215 50% 10% / 0.7), transparent),
-      radial-gradient(ellipse 500px 500px at 80% 70%, hsl(210 40% 8% / 0.6), transparent),
-      radial-gradient(ellipse 400px 300px at 50% 50%, hsl(220 45% 12% / 0.5), transparent);
+      radial-gradient(ellipse 600px 400px at 20% 30%, hsl(195 65% 22% / 0.7), transparent),
+      radial-gradient(ellipse 500px 500px at 80% 70%, hsl(200 60% 14% / 0.6), transparent),
+      radial-gradient(ellipse 400px 300px at 50% 50%, hsl(190 55% 20% / 0.5), transparent);
     background-attachment: fixed;
   }
 
