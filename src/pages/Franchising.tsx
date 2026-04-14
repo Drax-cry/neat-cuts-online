@@ -1,4 +1,6 @@
 import { TrendingUp, Users, MapPin, CheckCircle, ArrowRight } from "lucide-react";
+import Navbar from "@/components/Navbar";
+import Footer from "@/components/Footer";
 
 const benefits = [
   "Marca consolidada no mercado",
@@ -39,7 +41,8 @@ const steps = [
 
 const FranchisingPage = () => {
   return (
-    <div className="min-h-screen bg-background pt-20">
+    <div className="min-h-screen bg-background">
+      <Navbar />
       {/* Hero */}
       <section className="py-28 px-4 text-center relative overflow-hidden">
         <div className="absolute inset-0 bg-gradient-to-b from-primary/5 to-transparent" />
