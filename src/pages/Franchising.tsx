@@ -44,7 +44,7 @@ const FranchisingPage = () => {
     <div className="min-h-screen bg-background">
       <Navbar />
       {/* Hero */}
-      <section className="py-28 px-4 text-center relative overflow-hidden">
+      <section className="pt-28 py-28 px-4 text-center relative overflow-hidden">
         <div className="absolute inset-0 bg-gradient-to-b from-primary/5 to-transparent" />
         <div className="relative max-w-4xl mx-auto">
           <p className="text-primary uppercase tracking-[0.3em] text-xs font-body mb-4">
