@@ -14,8 +14,8 @@ export default {
     },
     extend: {
       fontFamily: {
-        display: ["Playfair Display", "serif"],
-        body: ["Raleway", "sans-serif"],
+        display: ["Cinzel Decorative", "serif"],
+        body: ["Cinzel", "serif"],
       },
       colors: {
         border: "hsl(var(--border))",
