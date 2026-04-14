@@ -223,6 +223,7 @@ const FranchisingPage = () => {
           </form>
         </div>
       </section>
+      <Footer />
     </div>
   );
 };
