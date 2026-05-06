@@ -5,6 +5,7 @@ import logo from "@/assets/logo.png";
 
 const links = [
   { label: "Serviços", href: "#servicos", type: "anchor" },
+  { label: "Planos", href: "/planos", type: "route" },
   { label: "Sobre", href: "#sobre", type: "anchor" },
   { label: "Contato", href: "#contato", type: "anchor" },
 ];
