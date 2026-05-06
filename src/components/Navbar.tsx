@@ -7,7 +7,6 @@ const links = [
   { label: "Serviços", href: "#servicos", type: "anchor" },
   { label: "Sobre", href: "#sobre", type: "anchor" },
   { label: "Contato", href: "#contato", type: "anchor" },
-  { label: "Franchising", href: "/franchising", type: "route" },
 ];
 
 const Navbar = () => {
