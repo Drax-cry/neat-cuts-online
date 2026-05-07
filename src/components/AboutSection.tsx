@@ -1,4 +1,4 @@
-import heroImg from "@/assets/hero-barber.jpg";
+import heroImg from "@/assets/shop-7.jpg";
 
 const stats = [
   { number: "7+", label: "Anos de experiência" },
