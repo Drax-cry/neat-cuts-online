@@ -11,6 +11,7 @@ import shop3 from "@/assets/shop-3.jpg";
 import shop4 from "@/assets/shop-4.jpg";
 import shop5 from "@/assets/shop-5.jpg";
 import shop6 from "@/assets/shop-6.jpg";
+import shop7 from "@/assets/shop-7.jpg";
 
 const images = [
   { src: shop1, alt: "Ambiente da barbearia" },
@@ -19,6 +20,7 @@ const images = [
   { src: shop4, alt: "Barber pole clássico" },
   { src: shop5, alt: "Barbeiro em ação" },
   { src: shop6, alt: "Corte sendo finalizado" },
+  { src: shop7, alt: "Barbeiro com tesoura" },
 ];
 
 const GallerySection = () => {
