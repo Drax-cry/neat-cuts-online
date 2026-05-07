@@ -8,11 +8,13 @@ import {
 import shop1 from "@/assets/shop-1.jpg";
 import shop2 from "@/assets/shop-2.jpg";
 import shop3 from "@/assets/shop-3.jpg";
+import shop4 from "@/assets/shop-4.jpg";
 
 const images = [
   { src: shop1, alt: "Ambiente da barbearia" },
   { src: shop2, alt: "Ferramentas vintage" },
   { src: shop3, alt: "Sala de espera premium" },
+  { src: shop4, alt: "Barber pole clássico" },
 ];
 
 const GallerySection = () => {
