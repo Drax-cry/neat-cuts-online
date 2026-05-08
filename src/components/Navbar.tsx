@@ -7,6 +7,7 @@ const links = [
   { label: "Serviços", href: "#servicos", type: "anchor" },
   { label: "Planos", href: "/planos", type: "route" },
   { label: "Sobre", href: "#sobre", type: "anchor" },
+  { label: "Loja", href: "https://auth.katail.com/clube-do-corte", type: "external" },
   { label: "Contato", href: "#contato", type: "anchor" },
 ];
 
