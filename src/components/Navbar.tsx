@@ -80,6 +80,8 @@ const Navbar = () => {
               <a
                 key={l.href}
                 href={l.href}
+                target={l.type === "external" ? "_blank" : undefined}
+                rel={l.type === "external" ? "noopener noreferrer" : undefined}
                 onClick={() => setOpen(false)}
                 className="font-body text-xs uppercase tracking-[0.2em] text-foreground/70 hover:text-primary transition-colors"
               >
