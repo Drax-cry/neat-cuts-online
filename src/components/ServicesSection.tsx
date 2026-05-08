@@ -44,24 +44,33 @@ const ServicesSection = () => {
           <div className="divider-gold w-20 mx-auto" />
         </div>
         <ul className="bg-card/40 backdrop-blur-sm border border-border/60 rounded divide-y divide-border/40">
-          {services.map((service, i) => (
-            <li
-              key={i}
-              className="group flex items-center gap-4 px-5 py-4 hover:bg-primary/5 transition-colors"
-            >
-              <span className="flex items-center justify-center w-9 h-9 rounded-full border border-primary/30 text-primary flex-shrink-0">
-                <Scissors className="w-4 h-4" />
-              </span>
-              <div className="flex-1 min-w-0">
-                <h3 className="font-display text-base text-foreground leading-tight">
-                  {service.title}
-                </h3>
-              </div>
-              <span className="text-primary font-display text-sm md:text-base font-semibold whitespace-nowrap">
-                {service.price}
-              </span>
-            </li>
-          ))}
+          {services.map((service, i) => {
+            const message = `Olá! Gostaria de agendar o serviço: ${service.title} (${service.price}).`;
+            const href = `https://wa.me/5511999990000?text=${encodeURIComponent(message)}`;
+            return (
+              <li key={i}>
+                <a
+                  href={href}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="group flex items-center gap-4 px-5 py-4 hover:bg-primary/5 transition-colors cursor-pointer"
+                  aria-label={`Agendar ${service.title} pelo WhatsApp`}
+                >
+                  <span className="flex items-center justify-center w-9 h-9 rounded-full border border-primary/30 text-primary flex-shrink-0 group-hover:bg-primary group-hover:text-primary-foreground transition-colors">
+                    <Scissors className="w-4 h-4" />
+                  </span>
+                  <div className="flex-1 min-w-0">
+                    <h3 className="font-display text-base text-foreground leading-tight">
+                      {service.title}
+                    </h3>
+                  </div>
+                  <span className="text-primary font-display text-sm md:text-base font-semibold whitespace-nowrap">
+                    {service.price}
+                  </span>
+                </a>
+              </li>
+            );
+          })}
         </ul>
       </div>
     </section>
