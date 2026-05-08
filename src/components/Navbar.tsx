@@ -7,6 +7,7 @@ const links = [
   { label: "Serviços", href: "#servicos", type: "anchor" },
   { label: "Planos", href: "/planos", type: "route" },
   { label: "Sobre", href: "#sobre", type: "anchor" },
+  { label: "Loja", href: "https://auth.katail.com/clube-do-corte", type: "external" },
   { label: "Contato", href: "#contato", type: "anchor" },
 ];
 
@@ -46,6 +47,8 @@ const Navbar = () => {
               <a
                 key={l.href}
                 href={l.href}
+                target={l.type === "external" ? "_blank" : undefined}
+                rel={l.type === "external" ? "noopener noreferrer" : undefined}
                 className="font-body text-xs uppercase tracking-[0.2em] text-foreground/70 hover:text-primary transition-colors"
               >
                 {l.label}
@@ -77,6 +80,8 @@ const Navbar = () => {
               <a
                 key={l.href}
                 href={l.href}
+                target={l.type === "external" ? "_blank" : undefined}
+                rel={l.type === "external" ? "noopener noreferrer" : undefined}
                 onClick={() => setOpen(false)}
                 className="font-body text-xs uppercase tracking-[0.2em] text-foreground/70 hover:text-primary transition-colors"
               >
