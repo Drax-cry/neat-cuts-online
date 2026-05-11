@@ -25,9 +25,12 @@ const HeroSection = () => {
           <span className="text-foreground">&</span>{" "}
           <span className="text-gold-gradient">Tradição</span>
         </h1>
+        <p className="font-body text-primary/90 uppercase tracking-[0.3em] text-xs md:text-sm mb-4 animate-fade-in-up" style={{ animationDelay: "0.3s" }}>
+          Barbearia Premium em Braga, Portugal
+        </p>
         <p className="font-body text-muted-foreground text-base md:text-lg max-w-xl mx-auto mb-10 animate-fade-in-up leading-relaxed" style={{ animationDelay: "0.4s" }}>
-          Uma experiência única de barbearia onde tradição encontra sofisticação.
-          Cortes precisos, barba impecável e um ambiente exclusivo.
+          Uma experiência única de barbearia no coração de Braga, onde tradição
+          encontra sofisticação. Cortes precisos, barba impecável e um ambiente exclusivo.
         </p>
         <div className="flex flex-col sm:flex-row gap-4 justify-center animate-fade-in-up" style={{ animationDelay: "0.6s" }}>
           <a
