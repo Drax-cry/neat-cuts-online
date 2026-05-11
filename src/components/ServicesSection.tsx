@@ -46,7 +46,7 @@ const ServicesSection = () => {
         <ul className="bg-card/40 backdrop-blur-sm border border-border/60 rounded divide-y divide-border/40">
           {services.map((service, i) => {
             const message = `Olá! Gostaria de agendar o serviço: ${service.title} (${service.price}).`;
-            const href = `https://wa.me/5511999990000?text=${encodeURIComponent(message)}`;
+            const href = `https://wa.me/351910179952?text=${encodeURIComponent(message)}`;
             return (
               <li key={i}>
                 <a

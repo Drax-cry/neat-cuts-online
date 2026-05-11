@@ -1,8 +1,8 @@
 import { MapPin, Phone, Clock, Instagram } from "lucide-react";
 
 const info = [
-  { icon: MapPin, label: "Endereço", value: "Rua das Navalhas, 123 — Centro" },
-  { icon: Phone, label: "Telefone", value: "(11) 99999-0000" },
+  { icon: MapPin, label: "Endereço", value: "Largo do Beco 46, 4700-205 Braga" },
+  { icon: Phone, label: "Telefone", value: "+351 910 179 952" },
   { icon: Clock, label: "Horário", value: "Seg-Sáb: 9h às 20h" },
   { icon: Instagram, label: "Instagram", value: "@clubedocorte" },
 ];
@@ -43,7 +43,7 @@ const ContactSection = () => {
           ))}
         </div>
         <a
-          href="https://wa.me/5511999990000"
+          href="https://wa.me/351910179952"
           target="_blank"
           rel="noopener noreferrer"
           className="inline-flex items-center gap-3 px-12 py-4 bg-primary text-primary-foreground font-body font-semibold uppercase tracking-wider text-sm hover:opacity-90 transition-opacity rounded-sm shadow-[0_4px_20px_-4px_hsl(40_70%_50%/0.4)]"

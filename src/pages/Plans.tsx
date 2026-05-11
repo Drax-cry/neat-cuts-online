@@ -59,7 +59,7 @@ const gallery = [
 
 const Plans = () => {
   const whatsappUrl = (plan: string) =>
-    `https://wa.me/5511999990000?text=${encodeURIComponent(
+    `https://wa.me/351910179952?text=${encodeURIComponent(
       `Olá! Tenho interesse no plano ${plan} do Clube do Corte.`
     )}`;
 
