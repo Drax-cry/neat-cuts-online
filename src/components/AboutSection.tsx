@@ -3,7 +3,7 @@ import heroImg from "@/assets/shop-7.jpg";
 const stats = [
   { number: "7+", label: "Anos de experiência" },
   { number: "15k+", label: "Clientes atendidos" },
-  { number: "5", label: "Barbeiros experts" },
+  { number: "2", label: "Barbeiros experts" },
 ];
 
 const AboutSection = () => {
