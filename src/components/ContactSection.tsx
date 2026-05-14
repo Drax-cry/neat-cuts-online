@@ -20,7 +20,8 @@ const ContactSection = () => {
         </h2>
         <div className="divider-gold w-20 mx-auto mb-6" />
         <p className="text-muted-foreground font-body max-w-md mx-auto mb-14 text-sm">
-          Entre em contato e garanta o seu lugar. Atendimento com hora marcada.
+          Entre em contato e garanta o seu lugar na nossa barbearia em Braga.
+          Atendimento com hora marcada.
         </p>
         <div className="grid sm:grid-cols-2 gap-5 mb-14">
           {info.map((item, i) => (
