@@ -7,7 +7,7 @@ const HeroSection = () => {
       <div className="absolute inset-0">
         <img
           src={heroImg}
-          alt="Interior da barbearia"
+          alt="Interior da barbearia Clube do Corte em Braga"
           width={1920}
           height={1080}
           className="w-full h-full object-cover"
@@ -21,16 +21,16 @@ const HeroSection = () => {
           className="w-36 md:w-48 mb-8 animate-fade-in-up drop-shadow-2xl"
         />
         <h1 className="font-display text-4xl md:text-6xl lg:text-7xl font-bold mb-6 animate-fade-in-up" style={{ animationDelay: "0.2s" }}>
-          <span className="text-gold-gradient">Estilo</span>{" "}
-          <span className="text-foreground">&</span>{" "}
-          <span className="text-gold-gradient">Tradição</span>
+          <span className="text-gold-gradient">Barbearia</span>{" "}
+          <span className="text-foreground">em</span>{" "}
+          <span className="text-gold-gradient">Braga</span>
         </h1>
         <p className="font-body text-primary/90 uppercase tracking-[0.3em] text-xs md:text-sm mb-4 animate-fade-in-up" style={{ animationDelay: "0.3s" }}>
           Barbearia Premium em Braga, Portugal
         </p>
         <p className="font-body text-muted-foreground text-base md:text-lg max-w-xl mx-auto mb-10 animate-fade-in-up leading-relaxed" style={{ animationDelay: "0.4s" }}>
-          Uma experiência única de barbearia no coração de Braga, onde tradição
-          encontra sofisticação. Cortes precisos, barba impecável e um ambiente exclusivo.
+          Clube do Corte une tradição e sofisticação no coração de Braga.
+          Cortes masculinos, barba impecável, sobrancelhas e tratamentos num ambiente exclusivo.
         </p>
         <div className="flex flex-col sm:flex-row gap-4 justify-center animate-fade-in-up" style={{ animationDelay: "0.6s" }}>
           <a
