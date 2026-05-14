@@ -36,11 +36,17 @@
     {
       "@context": "https://schema.org",
       "@type": "BarberShop",
+      "@id": "https://neat-cuts-online.lovable.app/#barbearia",
       "name": "Clube do Corte Barbearia",
-      "image": "https://clubedocorte.pt/favicon.png",
-      "url": "https://clubedocorte.pt/",
+      "description": "Barbearia premium em Braga, Portugal, especializada em cortes masculinos, barba, sobrancelhas, limpeza facial e tratamentos capilares.",
+      "image": "https://neat-cuts-online.lovable.app/favicon.png",
+      "logo": "https://neat-cuts-online.lovable.app/favicon.png",
+      "url": "https://neat-cuts-online.lovable.app/",
       "telephone": "+351910179952",
+      "email": "",
       "priceRange": "€€",
+      "currenciesAccepted": "EUR",
+      "paymentAccepted": "Cash, Card",
       "address": {
         "@type": "PostalAddress",
         "streetAddress": "Largo do Beco 46",
@@ -61,7 +67,17 @@
         "closes": "20:00"
       }],
       "sameAs": ["https://www.instagram.com/clubedocorte"],
-      "areaServed": "Braga, Portugal"
+      "areaServed": "Braga, Portugal",
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Serviços de barbearia em Braga",
+        "itemListElement": [
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Corte masculino em Braga" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Barba em Braga" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Sobrancelhas e limpeza facial" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Tratamentos capilares masculinos" } }
+        ]
+      }
     }
     </script>
   </head>
