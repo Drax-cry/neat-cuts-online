@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://clubedocorte.pt/sitemap.xml
+Sitemap: https://neat-cuts-online.lovable.app/sitemap.xml

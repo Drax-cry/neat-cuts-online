@@ -17,7 +17,7 @@ const AboutSection = () => {
           <div className="overflow-hidden rounded-sm">
             <img
               src={heroImg}
-              alt="Nossa barbearia"
+              alt="Espaço premium do Clube do Corte Barbearia em Braga"
               loading="lazy"
               width={1920}
               height={1080}
@@ -35,9 +35,9 @@ const AboutSection = () => {
           </h2>
           <div className="divider-gold w-16 mb-8" />
           <p className="text-muted-foreground font-body leading-relaxed mb-5 text-sm">
-            Desde 2018, oferecemos uma experiência premium em cada detalhe.
-            Nosso espaço foi pensado para ser um refúgio masculino — um lugar
-            onde estilo, tradição e conforto se encontram.
+            Desde 2018, oferecemos uma experiência premium em Braga em cada
+            detalhe. Nosso espaço no Largo do Beco foi pensado para ser um
+            refúgio masculino onde estilo, tradição e conforto se encontram.
           </p>
           <p className="text-muted-foreground font-body leading-relaxed mb-10 text-sm">
             Nossa equipe de barbeiros é formada por profissionais apaixonados
