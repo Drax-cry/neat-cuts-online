@@ -16,7 +16,7 @@ const ContactSection = () => {
           Fale Conosco
         </p>
         <h2 className="font-display text-3xl md:text-5xl font-bold text-foreground mb-5">
-          Agende seu horário
+          Agende seu horário na Barbearia Clube do Corte
         </h2>
         <div className="divider-gold w-20 mx-auto mb-6" />
         <p className="text-muted-foreground font-body max-w-md mx-auto mb-14 text-sm">

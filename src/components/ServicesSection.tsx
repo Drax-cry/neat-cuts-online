@@ -28,9 +28,23 @@ const services = [
   { title: "Sobrancelha Navalha", price: "EUR 5,00" },
 ];
 
+const offersJsonLd = {
+  "@context": "https://schema.org",
+  "@type": "OfferCatalog",
+  "name": "Serviços e preços da Barbearia Clube do Corte em Braga",
+  "itemListElement": services.map((s) => ({
+    "@type": "Offer",
+    "priceCurrency": "EUR",
+    "price": parseFloat(s.price.replace("EUR", "").replace(",", ".").trim()),
+    "itemOffered": { "@type": "Service", "name": `${s.title} — Barbearia em Braga` },
+    "seller": { "@type": "BarberShop", "name": "Clube do Corte Barbearia" },
+  })),
+};
+
 const ServicesSection = () => {
   return (
     <section id="servicos" className="py-28 px-4 relative">
+      <script type="application/ld+json">{JSON.stringify(offersJsonLd)}</script>
       <div className="absolute top-0 left-1/2 -translate-x-1/2 w-px h-16 bg-gradient-to-b from-transparent via-primary/30 to-transparent" />
       <div className="max-w-3xl mx-auto">
         <div className="text-center mb-16">
@@ -39,9 +53,14 @@ const ServicesSection = () => {
             O que oferecemos
           </p>
           <h2 className="font-display text-3xl md:text-5xl font-bold text-foreground mb-5">
-            Nossos Serviços
+            Serviços da Barbearia em Braga
           </h2>
           <div className="divider-gold w-20 mx-auto" />
+          <p className="text-muted-foreground font-body text-sm max-w-xl mx-auto mt-6">
+            Tabela completa de preços: corte masculino, barba, sobrancelhas, limpeza
+            facial e tratamentos capilares no Clube do Corte, Braga. Clique num serviço
+            para agendar diretamente pelo WhatsApp.
+          </p>
         </div>
         <ul className="bg-card/40 backdrop-blur-sm border border-border/60 rounded divide-y divide-border/40">
           {services.map((service, i) => {
