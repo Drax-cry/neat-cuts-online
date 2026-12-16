@@ -1,3 +1,7 @@
-# Welcome to your Lovable project
+# Clube do Corte
 
-TODO: Document your project here
+Site estatico da barbearia (clubedocorte.pt).
+
+- O site esta em `site/`.
+- `npm run build` copia-o para `dist/`, a pasta a publicar.
+- A versao anterior (Lovable) esta no ramo `site-antigo`.
